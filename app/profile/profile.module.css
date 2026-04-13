@@ -1,0 +1,76 @@
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  padding-top: 1rem;
+}
+
+.settingsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.settingCard {
+  background-color: rgba(128, 128, 128, 0.05);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.settingCard:focus-within, .settingCard:hover {
+  border-color: var(--primary);
+}
+
+.settingCard h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.slider {
+  width: 100%;
+  height: 12px;
+  background: rgba(128, 128, 128, 0.2);
+  outline: none;
+  border-radius: 10px;
+  appearance: none;
+}
+
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--primary);
+  cursor: pointer;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.active {
+  background-color: var(--foreground);
+  color: var(--background);
+  border: 2px solid var(--primary);
+}
+
+[data-theme='high-contrast'] .active,
+[data-theme='yellow-on-blue'] .active {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-color: var(--foreground); /* For contrast boundaries */
+}
+
+.actionZone {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
